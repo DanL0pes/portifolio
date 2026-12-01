@@ -1,0 +1,21 @@
+{
+  "name": "portfolio-dan",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "data:github": "node scripts/github-stats.mjs"
+  },
+  "dependencies": {
+    "next": "latest",
+    "react": "latest",
+    "react-dom": "latest"
+  },
+  "devDependencies": {
+    "typescript": "^5",
+    "@types/react": "latest",
+    "@types/node": "latest"
+  }
+}
